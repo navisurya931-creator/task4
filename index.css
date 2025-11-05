@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding:0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+}
+
+header {
+    width: 100%;
+    padding: 20px 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #072410b1;
+}
+
+header .logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header .btn {
+    background: rgb(83, 212, 3);
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #008cba;
+}
+
+.hero {
+    height: 90vh;
+
+    background: url('tr.jpg') no-repeat center/cover;
+    background: wid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-box {
+    text-align: center;
+    color: white;
+    background: rgba(0,0,0,0.4);
+    padding: 25px 50px;
+    border-radius: 10px;
+}
+
+.text-box h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.text-box p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn2 {
+    background: white;
+    color: #008cba;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}

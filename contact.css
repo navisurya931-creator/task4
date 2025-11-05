@@ -1,0 +1,42 @@
+#contact {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  background: #181818;
+  color: #fff;
+  padding: 60px 20px;
+}
+
+.contact-container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: rgba(40, 40, 40, 0.98);
+  border-radius: 12px;
+  box-shadow: 0 4px 32px #2600ff;
+  padding: 40px 32px;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 2.2rem;
+  margin-bottom: 26px;
+  color: #2600ff;
+  letter-spacing: 1.2px;
+}
+
+.contact-details {
+  font-size: 1.15rem;
+  line-height: 2.1;
+}
+
+.contact-label {
+  color: #3700ff;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+a {
+  color: #69d009;
+  
+
+}
